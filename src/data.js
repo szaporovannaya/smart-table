@@ -1,4 +1,4 @@
-const BASE_URL = 'https://education-services.ru';
+const BASE_URL = 'https://webinars.webdev.education-services.ru/sp7-api';
 
 export function initData() {
     let sellers;
